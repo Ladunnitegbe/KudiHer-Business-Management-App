@@ -1,12 +1,9 @@
-import { useState } from "react";
-import PreLogin from "./pages/PreLogin";
-import viteLogo from "/vite.svg";
-import "./App.css";
+import CreateAccount from "./pages/createAccount";
 
 function App() {
   return (
     <>
-      <PreLogin />
+      <CreateAccount />
     </>
   );
 }
